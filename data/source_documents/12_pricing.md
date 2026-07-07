@@ -1,4 +1,4 @@
-# Pricing & Payment Structure
+﻿# Pricing & Payment Structure
 
 ## Modular Pricing Model
 We believe in absolute transparency and flexibility. Therefore, we do not lock you into rigid, one-size-fits-all bundles. Our services are entirely **modular and a la carte**. 

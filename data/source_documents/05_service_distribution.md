@@ -1,4 +1,4 @@
-# Service: Global Book Distribution Strategy
+﻿# Service: Global Book Distribution Strategy
 
 ## Overview
 Enterprise-grade distribution pipelines that sync your book to over 40,000 retail nodes across 180+ countries. We manage all technical setups for global distribution.

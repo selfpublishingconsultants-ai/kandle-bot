@@ -1,4 +1,4 @@
-# Service: Royalty Intelligence
+﻿# Service: Royalty Intelligence
 
 ## Overview
 Integrated sales tracking and automated royalty accounting systems. We configure your dashboard pipelines so you can track sales across multiple international platforms in real-time, receiving transparent and direct payouts.

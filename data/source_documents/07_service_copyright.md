@@ -1,4 +1,4 @@
-# Service: Copyright & Rights Protection
+﻿# Service: Copyright & Rights Protection
 
 ## Overview
 Intellectual property security and official rights registration. We handle the technical and legal paperwork required to officially register your book's copyright, ensuring you maintain legal evidence of ownership.

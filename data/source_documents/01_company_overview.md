@@ -1,16 +1,19 @@
-# Company Overview
+﻿# Company Overview
 
 ## Identity
-- **Company Name**: Self Publishing Consultant
-- **Tagline**: "From Manuscript to Global Bookshelf"
+- **Company Name**: Kandle Direct Publishing
+- **Tagline**: "Your Book Publishing Journey Starts with Kandle Direct"
 - **Mission**: Professional self-publishing services with end-to-end support, helping authors retain 100% creative and legal rights.
-- **Social Media**: @selfpubconsult (Twitter)
-- **Website**: https://selfpublishingconsultant.com
+- **Social Media**: @kandledirect (Twitter)
+- **Website**: https://kandledirectpublishing.com
 
 ## Contact Information
 - **Phone & WhatsApp**: +44 7922 656521
-- **Email**: selfpublishingconsultants@gmail.com
-- **Head Office**: 100 Innovation Drive, San Francisco, CA 94111
+- **Email**: info@kandledirectpublishing.com
+- **Offices**:
+  - New York Office: 123 Broadway, Suite 1500, New York, NY 10007
+  - Los Angeles Office: 456 Wilshire Blvd, Suite 200, Los Angeles, CA 90010
+  - UK Office: 173 Dallow Rd, Luton LU1 1NX, GB
 
 ## Trust Indicators & Credibility
 - **Trustpilot Rating**: Excellent 4.9/5

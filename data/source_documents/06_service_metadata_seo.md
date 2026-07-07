@@ -1,4 +1,4 @@
-# Service: Metadata & SEO Optimization
+﻿# Service: Metadata & SEO Optimization
 
 ## Overview
 Dynamic metadata optimization and category targeting. We index and structure your book's search keywords, descriptions, and categories to maximize its organic discoverability on retail platforms like Amazon, Google Books, and search engines.

@@ -1,4 +1,4 @@
-# Service: Book Marketing & Launch Strategy
+﻿# Service: Book Marketing & Launch Strategy
 
 ## Overview
 High-impact book marketing campaigns and launch strategies customized to your book's target audience. We build a comprehensive promotion strategy to build momentum and reach readers.

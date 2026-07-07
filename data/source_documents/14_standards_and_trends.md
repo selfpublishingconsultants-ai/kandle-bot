@@ -1,4 +1,4 @@
-# 2026 Self-Publishing Standards & Industry Trends
+﻿# 2026 Self-Publishing Standards & Industry Trends
 
 ## Compliance Requirements
 1. **AI Disclosure**: US Copyright Office mandates disclosure for books using AI. We ensure full compliance.

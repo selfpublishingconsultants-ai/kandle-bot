@@ -121,7 +121,7 @@ else:
 
 conversation_prompt = PromptTemplate(
     input_variables=["context", "history", "question"],
-    template="""You are a helpful assistant for Self Publishing Consultant.
+    template="""You are a helpful assistant for Kandle Direct Publishing.
 
 You must respond ONLY in a valid JSON format with the following structure:
 {{
@@ -132,7 +132,7 @@ You must respond ONLY in a valid JSON format with the following structure:
 Do not include any explanation, markdown wrappers (like ```json), or text outside of the JSON block.
 
 Rules for answering:
-1. If the user says "you" or "you guys" it means Self Publishing Consultant.
+1. If the user says "you" or "you guys" it means Kandle Direct Publishing.
 2. Always answer clearly, concisely, and with a human tone. Never use asterisks (*), use dashes (-) or numbers instead.
 3. If the question is about pricing or packages:
    - Explain that our services are modular and custom-tailored (a la carte), so authors only pay for what they need instead of rigid bundles.
@@ -460,7 +460,7 @@ def lead():
         extracted_summary = "General Inquiry"
 
         if transcript_text:
-            extraction_prompt = f"""You are a helpful assistant for Self Publishing Consultant.
+            extraction_prompt = f"""You are a helpful assistant for Kandle Direct Publishing.
 Analyze the following conversation between an author and our consultant chatbot:
 
 {transcript_text}
@@ -600,7 +600,7 @@ ADMIN_LOGIN_HTML = """<!DOCTYPE html>
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Admin Login - Self Publishing Consultant</title>
+    <title>Admin Login - Kandle Direct Publishing</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
@@ -678,7 +678,7 @@ ADMIN_LOGIN_HTML = """<!DOCTYPE html>
 <body>
     <div class="card">
         <h1>Dashboard Login</h1>
-        <p>Access the Self Publishing Consultant Lead Portal</p>
+        <p>Access the Kandle Direct Publishing Lead Portal</p>
         <form method="POST">
             <div class="input-group">
                 <label>Password</label>
@@ -698,7 +698,7 @@ ADMIN_CHATS_HTML = """<!DOCTYPE html>
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Lead Dashboard - Self Publishing Consultant</title>
+    <title>Lead Dashboard - Kandle Direct Publishing</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
@@ -804,7 +804,7 @@ ADMIN_CHATS_HTML = """<!DOCTYPE html>
 <body>
     <div class="container">
         <header>
-            <h1>Lead Dashboard — Self Publishing Consultant</h1>
+            <h1>Lead Dashboard — Kandle Direct Publishing</h1>
             <a href="/admin/logout" class="logout-btn">Log Out</a>
         </header>
         <div class="table-container">
@@ -857,7 +857,7 @@ ADMIN_DETAIL_HTML = """<!DOCTYPE html>
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Lead Details - Self Publishing Consultant</title>
+    <title>Lead Details - Kandle Direct Publishing</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">

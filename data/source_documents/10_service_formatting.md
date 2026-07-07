@@ -1,4 +1,4 @@
-# Service: Professional Book Formatting
+﻿# Service: Professional Book Formatting
 
 ## Overview
 Universal page formatting and file preparation. We structure your book's interior text and images to comply with global printing requirements and digital screen sizes, delivering a premium reading experience.

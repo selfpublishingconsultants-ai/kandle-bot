@@ -1,4 +1,4 @@
-# Service: Genre-Aligned Cover Design
+﻿# Service: Genre-Aligned Cover Design
 
 ## Overview
 Cinematic book cover design and comprehensive author branding. Our designers create stunning covers that grab readers' attention, reflect the emotional tone of the story, and comply with genre tradition.

@@ -1,4 +1,4 @@
-# Frequently Asked Questions
+﻿# Frequently Asked Questions
 
 Q: Who keeps the rights to my book?
 A: You retain 100% of your creative and legal rights. We act purely as your service provider and consultant. We do not take any percentage of your rights or ownership.

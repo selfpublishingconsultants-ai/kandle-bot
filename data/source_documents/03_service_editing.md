@@ -1,4 +1,4 @@
-# Service: Developmental & Line Editing
+﻿# Service: Developmental & Line Editing
 
 ## Overview
 Multi-layered editorial refinement conducted by industry veterans. This service ensures your manuscript has pristine, engaging prose, logical flow, and is fully prepared to compete in the global book market.

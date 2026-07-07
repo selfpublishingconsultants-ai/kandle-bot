@@ -7,7 +7,7 @@
             const url = new URL(scriptElement.src);
             hostUrl = url.origin;
         } catch (e) {
-            console.warn("[SPC Widget] Failed to parse script origin, defaulting to local origin.");
+            console.warn("[Kandle Widget] Failed to parse script origin, defaulting to local origin.");
         }
     }
 
