@@ -1088,27 +1088,31 @@
                 }
                 
                 const data = await response.json();
-                hideTypingIndicator();
                 
-                // Add response message to UI
-                if (data.answer && data.answer !== 'undefined') {
-                    addMessage(data.answer, 'bot');
-                }
+                // Add 3 second delay
+                setTimeout(() => {
+                    hideTypingIndicator();
+                    
+                    // Add response message to UI
+                    if (data.answer && data.answer !== 'undefined') {
+                        addMessage(data.answer, 'bot');
+                    }
 
-                // Track interests returned from server
-                if (data.interests && data.interests.length > 0) {
-                    updateInterestTags(data.interests);
-                }
+                    // Track interests returned from server
+                    if (data.interests && data.interests.length > 0) {
+                        updateInterestTags(data.interests);
+                    }
 
-                // Extract interests from the bot reply itself (service names mentioned)
-                if (data.answer) {
-                    extractInterestsFromText(data.answer);
-                }
-                
-                // Show lead form if requested
-                if (data.lead_required === true) {
-                    showLeadForm();
-                }
+                    // Extract interests from the bot reply itself (service names mentioned)
+                    if (data.answer) {
+                        extractInterestsFromText(data.answer);
+                    }
+                    
+                    // Show lead form if requested
+                    if (data.lead_required === true) {
+                        showLeadForm();
+                    }
+                }, 3000);
                 
             } catch (error) {
                 console.error('Error:', error);
@@ -1124,7 +1128,7 @@
             
             const avatarDiv = document.createElement('div');
             avatarDiv.className = 'avatar';
-            avatarDiv.textContent = sender === 'user' ? 'ME' : 'Kandle';
+            avatarDiv.textContent = sender === 'user' ? 'ME' : 'Alex';
             
             const bubbleDiv = document.createElement('div');
             bubbleDiv.className = 'bubble';

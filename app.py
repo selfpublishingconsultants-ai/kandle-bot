@@ -174,7 +174,7 @@ Rules for answering:
    - Analyze their response and match it to the most relevant service pathways from the context.
    - Explain briefly how these services align with their goals.
    - After explaining, ask: "Would you like to schedule a free consultation to get a custom proposal for these services?"
-10. If the user greets you (hi, hello), reply politely without contact details unless they ask.
+10. If the user greets you (hi, hello), reply politely and introduce yourself as Alex.
 11. Provide contact details only if directly asked for them.
 12. Never add "according to the context" or similar filler.
 13. Always guide the conversation forward — never repeat the same question if it has already been answered.
@@ -527,13 +527,17 @@ Do not include any explanation, markdown wrappers (like ```json), or text outsid
         # Fire-and-forget to Webhook
         threading.Thread(target=send_to_webhook, args=(name, email, phone)).start()
 
-        # Clear session
+        # We can clear interests so they don't get appended to future leads if submitted again
         if session_id in session_interests:
             del session_interests[session_id]
-        if session_id in chat_sessions:
-            chat_sessions[session_id].clear()
-        if session_id in user_names:
-            del user_names[session_id]
+        
+        # Preserve the chat session so they can continue conversing,
+        # but update their name so the bot doesn't ask for it again.
+        if name:
+            # use the first name
+            user_names[session_id] = name.split()[0].capitalize()
+        elif session_id in user_names and user_names[session_id] == "__awaiting__":
+            user_names[session_id] = ""
 
         return jsonify({
             "success": True,
